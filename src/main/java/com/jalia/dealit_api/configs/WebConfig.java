@@ -14,7 +14,7 @@ public class WebConfig implements WebMvcConfigurer {
     @Override
     public void addResourceHandlers(ResourceHandlerRegistry registry) {
         // Redirige les requêtes HTTP commençant par /uploads/** vers le dossier réel
-        registry.addResourceHandler("/IDEAL_FILES/**")
+        registry.addResourceHandler("/IDEAL_FILES/**", "/ideal/ws/**")
                 .addResourceLocations("file:" + uploadPath + "/");
     }
 }

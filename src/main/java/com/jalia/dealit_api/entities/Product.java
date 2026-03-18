@@ -22,6 +22,7 @@ public class Product {
 
     @Column(columnDefinition = "TEXT")
     private String description;
+
     private Double price;
 
     @Enumerated(EnumType.STRING)
